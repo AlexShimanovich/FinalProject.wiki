@@ -1,8 +1,6 @@
-# Directed graph separator 
+# Directed graph separator WIKI
 
 # Abstract
-Efficient algorithms for finding directed graph separators can help solving NP problems, parallel computing task etc.
-The meeting logs are presented to the right -------------------------------------->
+Currently there is a working alpha prototype, parses simple txt file representing a graph and its output is three groups of nodes: the separator nodes, and the two groups representing the separated strongly connected elements of the graph.
 
-## Disclaimer
-This project is developed as part of the requirements for a final project at the software engineering department - [Azrieli College of Engineering](http://www.jce.ac.il/), Jerusalem, Israel.
+_Logs of the meeting with Dr Hassin are presented to the right_ -------------------------------------->
