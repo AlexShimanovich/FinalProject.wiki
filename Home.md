@@ -1,6 +1,6 @@
 # Directed graph separator DIARY
 
-## Kick-off meeting
+## Kick-off meeting, Semester A
 
 ### Date 4/9/2018
 
@@ -73,3 +73,24 @@ We also went over important points that need to be written in the alpha report, 
 ### Date 18/2/2019
 
 I presented a draft of the alpha report, we reviewed it together and of course Dr Hassin had some remarks, we also talked about important points for the video presentation. How to be brief but informative.
+
+## 11th meeting, Semester B
+
+### Date 26/3/2019
+
+Cleaning the table, important points and requirements for concluding the first part of the project include:
+More runtime results and graphs presenting them are required.
+Impovemnets to existing algorithms include selecting multiple time the same "W" (the group of vertices selected from the graph, through them we run the max flow algorithm).
+Test result on different types of graphs with more edges.
+Include an algorithm finding strongly connected components that will run on both parts after we find and remove the separator from the graph.
+
+## 12th meeting
+
+### Date 2/4/2019
+
+Review of scientific papers and sources for the second solution to the separator problem, a solution based on heuristic search (local search).
+Discussed solutions include "Fiduccia-Mattheyses" and "Kernighan–Lin" algorithms, we seek to use the ideas behind them in order to create a solution for our problem.
+
+
+
+
