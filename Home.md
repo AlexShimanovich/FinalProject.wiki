@@ -89,8 +89,18 @@ Include an algorithm finding strongly connected components that will run on both
 ### Date 2/4/2019
 
 Review of scientific papers and sources for the second solution to the separator problem, a solution based on heuristic search (local search).
-Discussed solutions include "Fiduccia-Mattheyses" and "Kernighan–Lin" algorithms, we seek to use the ideas behind them in order to create a solution for our problem.
+Discussed solutions include "Fiduccia-Mattheyses" and "Kernighan–Lin" algorithms, they are based on a default starting position and then trying to make small changes and checking if the course taken is bringing us closer to the solution.
+In case the direction chosen after some steps looks like a dead end the algorithm backtracks and searches for another path. We seek to use the ideas behind them in order to create a solution for our problem. Dr Hassin gave few ideas that I should take and implement.
 
+## 13th meeting, after Passover
+
+### Date 7/5/2019
+
+More focused discussion of "Kernighan–Lin" algorithm and the required modification that are needed in order to create a solution for our problem. They include:
+We dont need exactly even 2 parts after separation so we can swap and also MOVE vertices.
+We can start with random separator as big as half of the graph and check which vertices can we return back to the graph.
+The improvement cretarion we base our decision on is how many components there are when the separator vertices are removed from graph and what is the size of the biggest component.
+We take steps in each direction untill we get stuck and then backtrack.
 
 
 
