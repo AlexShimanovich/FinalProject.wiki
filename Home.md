@@ -99,8 +99,14 @@ In case the direction chosen after some steps looks like a dead end the algorith
 More focused discussion of "Kernighan–Lin" algorithm and the required modification that are needed in order to create a solution for our problem. They include:
 We dont need exactly even 2 parts after separation so we can swap and also MOVE vertices.
 We can start with random separator as big as half of the graph and check which vertices can we return back to the graph.
-The improvement cretarion we base our decision on is how many components there are when the separator vertices are removed from graph and what is the size of the biggest component.
-We take steps in each direction untill we get stuck and then backtrack.
+The improvement criterion we base our decision on is how many components there are when the separator vertices are removed from graph and what is the size of the biggest component.
+We take steps in each direction until we get stuck and then backtrack.
 
+## 14th meeting
 
+### Date 28/5/2019
+
+Fine tuning of the greedy local search algorithm, we experiment with different boundaries of initial random separator size and stopped on (number of nodes)/10 or a fixed 100, the minimum between them.
+The condition of "dead end" requiring to back track is getting a SCC (strongly connected components) bigger than 2/3 of the total nodes in graph.
+We will have multiple runs of this greedy algorithm, looking for the best result among them, the criterion for improvements is a balance between separator size (we want the smallest) and the size of SCCs, we dont want them to exceed some arbitrary limit.
 
