@@ -11,7 +11,7 @@ Dr Hassin explained the main vectors of the research in this field and gave gene
 
 ### Date 4/11/2018
 
-After reading the related research [paper](http://www.wisdom.weizmann.ac.il/~feige/Microsoft0407/fpt.pdf) that suggested a possible solution for our problem we reviewed it with Dr Hassin and constructed a pseudo code of an algorithm that will be implemented by me.
+After reading the related research [paper](http://www.wisdom.weizmann.ac.il/~feige/Microsoft0407/fpt.pdf) that suggested a possible mathematical basis for our problem. As it present a mathematical proof based on which we can design an algorithm that will solve the main problem presented in this project. We reviewed it with Dr Hassin and began construction of a pseudo code for an algorithm that will be implemented by me.
 We discussed the various parts of the algorithm and explained how and why it works. 
 
 ## Third meeting
@@ -19,6 +19,7 @@ We discussed the various parts of the algorithm and explained how and why it wor
 ### Date 3/12/2018
 
 Ive presented various libraries that can help me during the algorithm implementation, mainly those that implement the BFS and Edmund-Karp (Min-cut/Max-Flow), we reviewed them with Dr Hassin in order to find those that should suit us best. In order to be sure I needed to stress test those libraries to see if they really suit our needs in terms of efficiency.
+Now we begin to see the skeleton of the algorithm.
 
 ## Fourth meeting
 
@@ -45,6 +46,7 @@ So if the edge between them is found as part of cut we know that node num 5 is t
 
 We discussed the algorithm flow itself: Choosing W initial sizes, selecting W from the graph, separating it into A and B and making sure they are balanced enough. 
 We want to avoid cases where A or B are bigger than 0.75 of W size.
+Since we should stick to the mathematical proof presented at the beginning if we want to enjoy the efficient run-time of the algorithm.
 Then comes the part of connecting A to a source node and B to a target node with max capacity edges and running our min cut / max flow algorithm on the modified graph.
 We went over the iteration amounts needed for each step and the condition we consider when to stop the algorithm, in other words when we found sufficiently balanced cut.
 
@@ -53,7 +55,7 @@ We went over the iteration amounts needed for each step and the condition we con
 ### Date 28/1/2019
 
 We talked about how the whole algorithm is build from its different parts, combining the graph modification (that allows to get cut in nodes) with the algorithm and what could be problematic or act as a bottleneck.
-We checked the theoretical part again to understand how those random chosen group of nodes W will eventually with good probability provide us with the balanced cut if it exists in the graph.
+We checked the theoretical part again to understand how those random chosen group of nodes W will eventually with good probability provide us with the balanced cut if it exists in the graph. Based on the mathematical foundation.
 
 ## 8th meeting
 
@@ -65,7 +67,7 @@ I provided some basic run time results for the algorithm, we reviewed them and d
 
 ### Date 13/2/2019
 
-We looked at more thorough test results of our algorithm, discussed in detail the criteria of when the algorithm should return its result - we are looking for a minimal balanced separator but sometimes we need to sacrifice the size of the separator (compromise on a bigger size separatorn) in order to get more balance parts of strongly connected components from the graph, so the cut is a better one. But anyway we cannot exceed the initial requirement of each balance component is smaller than 3/4 of original graph.
+We looked at more thorough test results of our algorithm, discussed in detail the criteria of when the algorithm should return its result - we are looking for a minimal balanced separator but sometimes we need to sacrifice the size of the separator (compromise on a bigger size separator) in order to get more balance parts of strongly connected components from the graph, so the cut is a better one. But anyway we cannot exceed the initial requirement of each balance component is smaller than 3/4 of original graph.
 We also went over important points that need to be written in the alpha report, what detail is crucial and what can be omitted.
 
 ## 10th meeting
@@ -79,8 +81,8 @@ I presented a draft of the alpha report, we reviewed it together and of course D
 ### Date 26/3/2019
 
 Cleaning the table, important points and requirements for concluding the first part of the project include:
-More runtime results and graphs presenting them are required.
-Impovemnets to existing algorithms include selecting multiple time the same "W" (the group of vertices selected from the graph, through them we run the max flow algorithm).
+More run-time results and graphs presenting them are required.
+Improvements to existing algorithms include selecting multiple time the same "W" (the group of vertices selected from the graph, through them we run the max flow algorithm).
 Test result on different types of graphs with more edges.
 Include an algorithm finding strongly connected components that will run on both parts after we find and remove the separator from the graph.
 
@@ -114,9 +116,9 @@ We will have multiple runs of this greedy algorithm, looking for the best result
 
 ### Date 11/6/2019
 
-Reviewing some preliminary results of the greedy Local Search algorithm with different graph types and sizes, and the effect of switching criterions has on the runtime of the algorithm. The runtime with relation to graph size (number of nodes) but not in all graphs we find the biggest SCC + the smallest separator. 
+Reviewing some preliminary results of the greedy Local Search algorithm with different graph types and sizes, and the effect of switching criterions has on the run-time of the algorithm. The run-time with relation to graph size (number of nodes) but not in all graphs we find the biggest SCC + the smallest separator. 
 Another difficulty we face is the problem of creating "good" graphs randomly for testing purposes, by "good" graph we mean a graph with a few SCC that are big enough so our algorithm will have something to separate.
-Dr Hassin also pointed on an improvement to the algorithm of moving nodes from separator back to graph, by using similar approach as we used in previous algorithm - each graph related action checks if the current node is part of the separator, if it is we skip it and nodes that are adjacent to it. That saves us the need to modify the original graph structure (adjacency list) every time we move nodes back and forth. This implementation allowed for up to 25% runtime improvement over the many iterations we have in our algorithm.
+Dr Hassin also pointed on an improvement to the algorithm of moving nodes from separator back to graph, by using similar approach as we used in previous algorithm - each graph related action checks if the current node is part of the separator, if it is we skip it and nodes that are adjacent to it. That saves us the need to modify the original graph structure (adjacency list) every time we move nodes back and forth. This implementation allowed for up to 25% run-time improvement over the many iterations we have in our algorithm.
 
 ## 16th meeting
 
