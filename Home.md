@@ -110,3 +110,10 @@ Fine tuning of the greedy local search algorithm, we experiment with different b
 The condition of "dead end" requiring to back track is getting a SCC (strongly connected components) bigger than 2/3 of the total nodes in graph.
 We will have multiple runs of this greedy algorithm, looking for the best result among them, the criterion for improvements is a balance between separator size (we want the smallest) and the size of SCCs, we dont want them to exceed some arbitrary limit.
 
+## 15th meeting
+
+### Date 11/6/2019
+
+Reviewing some preliminary results of the greedy Local Search algorithm with different graph types and sizes, and the effect of switching criterions has on the runtime of the algorithm. The runtime with relation to graph size (number of nodes) but not in all graphs we find the biggest SCC + the smallest separator. 
+Another difficulty we face is the problem of creating "good" graphs randomly for testing purposes, by "good" graph we mean a graph with a few SCC that are big enough so our algorithm will have something to separate.
+Dr Hassin also pointed on an improvement to the algorithm of moving nodes from separator back to graph, its implementation allowed for up to 25% runtime improvement over the many iterations.
