@@ -116,7 +116,7 @@ We will have multiple runs of this greedy algorithm, looking for the best result
 
 Reviewing some preliminary results of the greedy Local Search algorithm with different graph types and sizes, and the effect of switching criterions has on the runtime of the algorithm. The runtime with relation to graph size (number of nodes) but not in all graphs we find the biggest SCC + the smallest separator. 
 Another difficulty we face is the problem of creating "good" graphs randomly for testing purposes, by "good" graph we mean a graph with a few SCC that are big enough so our algorithm will have something to separate.
-Dr Hassin also pointed on an improvement to the algorithm of moving nodes from separator back to graph, its implementation allowed for up to 25% runtime improvement over the many iterations.
+Dr Hassin also pointed on an improvement to the algorithm of moving nodes from separator back to graph, by using similar approach as we used in previous algorithm - each graph related action checks if the current node is part of the separator, if it is we skip it and nodes that are adjacent to it. That saves us the need to modify the original graph structure (adjacency list) every time we move nodes back and forth. This implementation allowed for up to 25% runtime improvement over the many iterations we have in our algorithm.
 
 ## 16th meeting
 
