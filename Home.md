@@ -12,7 +12,7 @@ Dr Hassin explained the main vectors of the research in this field and gave gene
 ### Date 4/11/2018
 
 After reading the related research [paper](http://www.wisdom.weizmann.ac.il/~feige/Microsoft0407/fpt.pdf) that suggested a possible mathematical basis for our problem. As it present a mathematical proof based on which we can design an algorithm that will solve the main problem presented in this project. We reviewed it with Dr Hassin and began construction of a pseudo code for an algorithm that will be implemented by me.
-We discussed the various parts of the algorithm and explained how and why it works. 
+We discussed the various parts of the future algorithm and explained how and why it should work. 
 
 ## Third meeting
 
