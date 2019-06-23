@@ -117,3 +117,11 @@ We will have multiple runs of this greedy algorithm, looking for the best result
 Reviewing some preliminary results of the greedy Local Search algorithm with different graph types and sizes, and the effect of switching criterions has on the runtime of the algorithm. The runtime with relation to graph size (number of nodes) but not in all graphs we find the biggest SCC + the smallest separator. 
 Another difficulty we face is the problem of creating "good" graphs randomly for testing purposes, by "good" graph we mean a graph with a few SCC that are big enough so our algorithm will have something to separate.
 Dr Hassin also pointed on an improvement to the algorithm of moving nodes from separator back to graph, its implementation allowed for up to 25% runtime improvement over the many iterations.
+
+## 16th meeting
+
+### Date 11/6/2019
+
+Discussion over different graphs that can serve as interesting run samples for our algorithm, beyond the usual grid graph with different size.
+We know that graph separation libraries exist but they are mostly for non directed graphs, for directed graphs those libraries suggest adding reverse edges for each edge - creating artificial non directed graph and then running the libraries algorithm.
+We worked on constructing directed graph examples that existing libraries fail to separate but our solution brings results. Using our algorithm with different success criterions we are able to morph almost topological (directed) graph into topological graph by removing the few circles that block the ability to sort the graph topologically. 
