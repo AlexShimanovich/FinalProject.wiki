@@ -126,4 +126,16 @@ Dr Hassin also pointed on an improvement to the algorithm of moving nodes from s
 
 Discussion over different graphs that can serve as interesting run samples for our algorithm, beyond the usual grid graph with different size.
 We know that graph separation libraries exist but they are mostly for non directed graphs, for directed graphs those libraries suggest adding reverse edges for each edge - creating artificial non directed graph and then running the libraries algorithm.
-We worked on constructing directed graph examples that existing libraries fail to separate but our solution brings results. Using our algorithm with different success criterions we are able to morph almost topological (directed) graph into topological graph by removing the few circles that block the ability to sort the graph topologically. 
+We worked on constructing directed graph examples that existing libraries fail to separate but our solution brings results. Using our algorithm with different success criteria we are able to morph almost topological (directed) graph into topological graph by removing the few circles that block the ability to sort the graph topologically. 
+
+## 17th meeting
+
+### Date 18/6/2019
+
+Looking over run results and discussing various parameter and variable tuning in our algorithms that can lead to more thorough coverage and / or better run-time. Dr Hassin directed what kind of test run results I need to provide in the report and what king of tests may shed light on the algorithms work.
+
+## 18th meeting
+
+### Date 25/6/2019
+
+Discussion over the structure of the projects final report, how to better articulate the work and represent it in the report, what to show in the video and what is expected from the final presentation in front of the examiners.
